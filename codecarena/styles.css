@@ -58,13 +58,15 @@ h1, h2, h3, h4 {
 /* Hero */
 .hero { padding-top: 58px; padding-bottom: 58px; }
 .project-label, .part-label, .mini-label { margin: 0; color: var(--blue); font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
-.hero > .project-label { text-align: center; }
 .hero h1 { max-width: 900px; margin: 14px auto 24px; text-align: center; font-size: clamp(30px, 4.3vw, 44px); font-weight: 700; line-height: 1.13; letter-spacing: -1.1px; }
 .hero h1 span { display: block; white-space: nowrap; }
 .authors { display: flex; flex-wrap: wrap; justify-content: center; gap: 5px 16px; text-align: center; font-size: 15px; line-height: 1.55; }
 .authors sup, .affiliations sup, .author-note sup { color: var(--blue); font-size: 0.72em; font-weight: 700; }
 .affiliations { margin: 9px 0 0; display: grid; gap: 3px; color: var(--ink-2); text-align: center; font-size: 13px; line-height: 1.5; }
 .author-note { margin: 7px 0 0; color: var(--quiet); text-align: center; font-size: 12px; }
+.acceptance { margin: 18px 0 0; text-align: center; }
+.acceptance-badge { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 8px 22px; border-radius: 999px; background: var(--blue); color: #fff; font-size: 16px; font-weight: 700; }
+.acceptance + .resource-buttons { margin-top: 12px; }
 .resource-buttons { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 28px 0 34px; }
 .resource-button { min-height: 40px; padding: 7px 20px; display: inline-flex; align-items: center; justify-content: center; gap: 9px; color: #fff; background: var(--dark); border: 1px solid transparent; border-radius: 999px; font-size: 13px; font-weight: 600; transition: background-color 0.16s ease; }
 .resource-button:hover { background: var(--dark-hover); }
